@@ -1,0 +1,7 @@
+# Downloaded datasets and trained weights (recreated by Day 6)
+data/
+*.pt
+
+.ipynb_checkpoints/
+__pycache__/
+.venv/
