@@ -16,6 +16,14 @@ Each notebook covers one day: short explanations, coding exercises, and automati
 | 6 | `day6_fashion_mnist.ipynb` | Full project: overfitting one batch, training, accuracy, saving and loading |
 | 7 | `day7_rewrite_and_debug.ipynb` | Rewriting from scratch, fixing 8 common bugs, a quick shape quiz, the weekly checklist |
 
+## What I did
+
+- **Wrote core operations by hand:** a numerically stable softmax, multi-head split and merge, a causal attention mask, and `nn.Linear`, each checked by automatic tests.
+- **Trained a linear regression with only tensors and autograd,** and derived the MSE gradients by hand to confirm they match autograd. It recovered the true parameters (w = 3, b = -2) as w = 2.992, b = -2.004.
+- **Built a character-level bigram language model,** including the dataset, data loaders, and training and validation loops. Validation loss fell from 3.68 to 1.86.
+- **Trained an MLP classifier on FashionMNIST** that reached 86% validation accuracy after 5 epochs on a GPU.
+- **Found and fixed 8 common PyTorch bugs,** including missing `zero_grad()`, silent broadcasting errors, dropout left on at inference, and CPU/GPU device mismatches.
+
 ## How to run
 
 1. Install PyTorch and torchvision using the command from [pytorch.org](https://pytorch.org/get-started/locally/).
